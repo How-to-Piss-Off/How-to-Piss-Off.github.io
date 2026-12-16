@@ -92,5 +92,12 @@
   document.getElementById("social").innerHTML = soc.join(" · ");
   document.getElementById("year").textContent = new Date().getFullYear();
 
+  // "What annoys you?" form
+  var tell = document.getElementById("tell");
+  if (S.annoyForm) {
+    document.getElementById("annoy").src = S.annoyForm + "?embedded=true";
+    document.getElementById("annoy-link").href = S.annoyForm;
+  } else if (tell) { tell.hidden = true; }
+
   render();
 })();

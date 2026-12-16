@@ -12,7 +12,8 @@ window.SERIES = {
   name: "How to Piss Off",
   penName: "Dimes Holdings",
   instagram: "",          // e.g. "howtopissoff" once the account exists (no @)
-  seriesUrl: ""           // Amazon series page URL once KDP has linked the books
+  seriesUrl: "",          // Amazon series page URL once KDP has linked the books
+  annoyForm: "https://docs.google.com/forms/d/e/1FAIpQLScOPVzbrHiMA1g9izv5GC_hjH5pOpz2gI7zWSbU9bLcuW28ng/viewform"  // Google Form "What annoys you?" (responses go to a linked Google Sheet)
 };
 
 window.BOOKS = [

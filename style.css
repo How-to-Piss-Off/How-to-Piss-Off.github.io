@@ -61,6 +61,12 @@ h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;lin
 .spine span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 20px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
 .spine small{font:800 9px/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:0 6px}
 
+.tell{background:#fff;padding:clamp(48px,7vw,96px) clamp(16px,4vw,48px)}
+.tell>*{max-width:900px;margin-left:auto;margin-right:auto}
+.tell h2{font-size:clamp(36px,5vw,64px);margin-bottom:8px}
+.form-wrap{border:3px solid var(--ink);border-radius:6px;overflow:hidden;background:#fff}
+.form-wrap iframe{display:block;width:100%;height:1100px;border:0}
+.tell .note{font-size:14px;color:var(--muted)}
 .foot{background:var(--ink);color:var(--cream);text-align:center;padding:40px 16px}
 .foot a{color:var(--cream)}
 .foot .small{font-size:13px;opacity:.65}
