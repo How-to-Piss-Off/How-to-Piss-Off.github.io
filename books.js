@@ -41,7 +41,7 @@ window.BOOKS = [
     inside: "The second biscuit you were not offered. The Tikkie you forgot to pay. The bike lane you mistook for a sidewalk. The hot sauce you requested for Oma's stamppot.",
     status: "live",
     kindleAsin: "B0HTZP2B97",
-    paperbackAsin: ""      // add once the paperback ASIN shows on the KDP Bookshelf
+    paperbackAsin: "B0HW2TT698"
   },
   {
     id: "hong-kong",
@@ -53,8 +53,8 @@ window.BOOKS = [
     hook: "This is a manual for offending seven and a half million people.",
     inside: "The escalator side you stood on. The red packet you filled with old notes. The clock you gave your boss. The fourteenth floor you were happy to live on.",
     status: "soon",
-    when: "for Lunar New Year 2027",
-    kindleAsin: "",
+    when: "to Amazon this week",
+    kindleAsin: "B0HV9H9NW8",   // switch status to "live" once the Amazon page is up
     paperbackAsin: ""
   },
   {
