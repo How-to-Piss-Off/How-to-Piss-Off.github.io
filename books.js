@@ -52,10 +52,10 @@ window.BOOKS = [
     alarm: "Auntie Alarm Scale",
     hook: "This is a manual for offending seven and a half million people.",
     inside: "The escalator side you stood on. The red packet you filled with old notes. The clock you gave your boss. The fourteenth floor you were happy to live on.",
-    status: "soon",
-    when: "to Amazon this week",
-    kindleAsin: "B0HV9H9NW8",   // switch status to "live" once the Amazon page is up
-    paperbackAsin: ""
+    status: "live",
+    when: "",
+    kindleAsin: "B0HV9H9NW8",
+    paperbackAsin: "B0HX4BWD9D"
   },
   {
     id: "czech",
